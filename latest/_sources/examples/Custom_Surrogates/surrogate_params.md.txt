@@ -140,8 +140,8 @@ print(recommendation)
 ```
 
     Recommendation from campaign:
-        Granularity  Pressure[bar]  Temperature[degree_C]    Solvent
-    186        fine            5.0             166.666667  Solvent C
+       Granularity  Pressure[bar]  Temperature[degree_C]    Solvent
+    18      coarse            1.0             144.444444  Solvent C
 
 
 
