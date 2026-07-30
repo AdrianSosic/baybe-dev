@@ -65,7 +65,7 @@ Its purpose is to show the workflow for using pre-trained surrogates in BayBE.
 
 ```python
 searchspace = SearchSpace.from_product(parameters=parameters, constraints=None)
-train_x = to_tensor(searchspace.discrete.comp_rep)
+train_x = to_tensor(searchspace.transform(searchspace.discrete.get_candidates()))
 train_y = torch.rand(train_x.size(dim=0))  # train with a random y vector
 ```
 
@@ -837,7 +837,7 @@ print(recommendation)
 
     Recommendation from campaign:
         Pressure[bar]  Temperature[degree_C]
-    19            5.0                  200.0
+    17            5.0             177.777778
 
 
 Add some fake results

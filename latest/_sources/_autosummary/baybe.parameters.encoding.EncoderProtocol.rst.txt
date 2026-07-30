@@ -1,0 +1,27 @@
+EncoderProtocol
+===============
+
+.. currentmodule:: baybe.parameters.encoding
+
+.. autoclass:: EncoderProtocol
+   :members:                              
+   :special-members: __call__
+   :show-inheritance:                 
+   :inherited-members:
+
+   
+   
+   .. rubric:: Public methods
+
+   .. autosummary::
+   
+      ~EncoderProtocol.__init__
+   
+      ~EncoderProtocol.__call__
+   
+   
+   
+
+   
+   
+   

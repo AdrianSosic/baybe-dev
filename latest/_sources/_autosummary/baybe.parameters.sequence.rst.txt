@@ -1,0 +1,31 @@
+baybe.parameters.sequence
+=========================
+
+.. automodule:: baybe.parameters.sequence
+  
+   
+   
+   
+
+   
+   
+   
+
+   
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+      :toctree:                                       
+      :template: custom-class-template.rst              
+   
+      SequenceParameter
+   
+   
+
+   
+   
+   
+
+
+

@@ -1,0 +1,64 @@
+SequenceParameter
+=================
+
+.. currentmodule:: baybe.parameters.sequence
+
+.. autoclass:: SequenceParameter
+   :members:                              
+   :special-members: __call__
+   :show-inheritance:                 
+   :inherited-members:
+
+   
+   
+   .. rubric:: Public methods
+
+   .. autosummary::
+   
+      ~SequenceParameter.__init__
+   
+      ~SequenceParameter.from_dict
+   
+      ~SequenceParameter.from_json
+   
+      ~SequenceParameter.is_in_range
+   
+      ~SequenceParameter.summary
+   
+      ~SequenceParameter.to_dict
+   
+      ~SequenceParameter.to_json
+   
+      ~SequenceParameter.to_searchspace
+   
+      ~SequenceParameter.to_subspace
+   
+      ~SequenceParameter.transform
+   
+   
+   
+
+   
+   
+   .. rubric:: Public attributes and properties
+
+   .. autosummary::
+   
+      ~SequenceParameter.active_values
+      ~SequenceParameter.comp_df
+      ~SequenceParameter.comp_rep_columns
+      ~SequenceParameter.description
+      ~SequenceParameter.is_continuous
+      ~SequenceParameter.is_discrete
+      ~SequenceParameter.is_finite
+      ~SequenceParameter.is_numerical
+      ~SequenceParameter.unit
+      ~SequenceParameter.values
+      ~SequenceParameter.alphabet
+      ~SequenceParameter.encoder
+      ~SequenceParameter.min_length
+      ~SequenceParameter.max_length
+      ~SequenceParameter.name
+      ~SequenceParameter.metadata
+   
+   

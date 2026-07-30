@@ -35,11 +35,15 @@ baybe.parameters
 
    custom
 
+   encoding
+
    enum
 
    numerical
 
    selectors
+
+   sequence
 
    substance
 

@@ -50,11 +50,11 @@ NumericalDiscreteParameter
       ~NumericalDiscreteParameter.description
       ~NumericalDiscreteParameter.is_continuous
       ~NumericalDiscreteParameter.is_discrete
+      ~NumericalDiscreteParameter.is_finite
       ~NumericalDiscreteParameter.is_numerical
       ~NumericalDiscreteParameter.unit
       ~NumericalDiscreteParameter.values
       ~NumericalDiscreteParameter.tolerance
-      ~NumericalDiscreteParameter.encoding
       ~NumericalDiscreteParameter.name
       ~NumericalDiscreteParameter.metadata
    
