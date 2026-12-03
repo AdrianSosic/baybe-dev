@@ -140,8 +140,8 @@ print(recommendation)
 ```
 
     Recommendation from campaign:
-       Granularity  Pressure[bar]    Solvent  Temperature[degree_C]
-    59      coarse            5.0  Solvent B                  200.0
+        Granularity  Pressure[bar]  Temperature[degree_C]    Solvent
+    266      medium            1.0             166.666667  Solvent C
 
 
 
@@ -178,9 +178,8 @@ print(recommendation)
 ```
 
     Recommendation from campaign:
-          Granularity  Pressure[bar]    Solvent  Temperature[degree_C]
-    index                                                             
-    0          coarse            1.0  Solvent A                  100.0
+      Granularity  Pressure[bar]  Temperature[degree_C]    Solvent
+    0      coarse            1.0                  100.0  Solvent A
 
 
 ## Using configuration instead

@@ -28,13 +28,18 @@ baybe.exceptions
       IncompatibleAcquisitionFunctionError
       IncompatibleArgumentError
       IncompatibleExplainerError
+      IncompatibleOverrideError
       IncompatibleSearchSpaceError
       IncompatibleSurrogateError
       IncompleteMeasurementsError
       InfeasibilityError
-      InfiniteSpaceError
       InputDataTypeWarning
       InvalidTargetValueError
+      LLMAuthenticationError
+      LLMCallError
+      LLMError
+      LLMRecoveryFailedError
+      LLMResponseWarning
       MinimumCardinalityViolatedWarning
       ModelNotTrainedError
       NoMCAcquisitionFunctionError

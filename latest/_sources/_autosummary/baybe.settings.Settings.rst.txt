@@ -43,7 +43,6 @@ Settings
       ~Settings.use_single_precision_torch
       ~Settings.DTypeFloatNumpy
       ~Settings.DTypeFloatTorch
-      ~Settings.default_dataframe_backend
       ~Settings.use_fpsample
       ~Settings.use_polars_for_constraints
    
